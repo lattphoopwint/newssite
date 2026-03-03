@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="panel">
+  <h2>Edit Article</h2>
+  <form method="post">
+    <label>Title
+      <input type="text" name="title" value="{{ article['title'] }}" required>
+    </label>
+    <label>Content
+      <textarea name="content" rows="18" required>{{ content }}</textarea>
+    </label>
+    <button type="submit">Save changes</button>
+  </form>
+</section>
+{% endblock %}

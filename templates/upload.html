@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="panel">
+  <h2>Upload News Article (.txt only)</h2>
+  <form method="post" enctype="multipart/form-data">
+    <label>Title
+      <input type="text" name="title" required>
+    </label>
+    <label>Article File
+      <input type="file" name="article_file" accept=".txt,text/plain" required>
+    </label>
+    <button type="submit">Upload</button>
+  </form>
+</section>
+{% endblock %}
